@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Disallow sensitive paths if any
+Disallow: /api/
+Disallow: /internal/
+
+Sitemap: https://json-compare.dev/sitemap.xml

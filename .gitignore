@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files (none expected for this client-side project)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+/.opencode
+/.planning
